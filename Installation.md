@@ -17,7 +17,10 @@ Put it somewhere you like.  Maybe MO2's tools folder?  Your own special hidey ho
 
 # Run Synthesis
 You're ready to run Synthesis!
+
+![Typical Usage](https://i.imgur.com/Wj2fGaF.gif)
+
 ## Are You a User?
-Maybe you want to [[Add Patchers]] and then [[Generate a Patch]]
+[[Add Patchers]] and then [[Generate a Patch]]
 ## Are You a Developer?
-Maybe you want to [[Create a Mutagen Patcher]]
+[[Create a Mutagen Patcher]]
