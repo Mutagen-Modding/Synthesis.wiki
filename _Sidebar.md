@@ -2,7 +2,7 @@
 * Overview
   * [[Installation]]
 * Users
-  * [[Adding Patchers]]
-  * [[Running Pipeline]]
+  * [[Add Patchers]]
+  * [[Generate a Patch]]
 * Developers
   * [[CLI Specification]]
