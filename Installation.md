@@ -9,11 +9,13 @@ https://dotnet.microsoft.com/download
 Installing just the .NET Core Runtime will let you open Synthesis, but it will not be able to build patchers and run them.  **The SDK is required for the whole pipeline to work as intended.**
 
 # Download Synthesis
-Currently the place to go is [this GitHub page's releases](https://github.com/Noggog/Synthesis/releases)
+Currently the place to go is [the release page](https://github.com/Noggog/Synthesis/releases)
 
-On the latest release, download _just_ the **Synthesis.exe** file.  The others are not needed.
+On the latest release, download _just_ the **Synthesis.exe** file.  The other files are not needed.
 
-Put it somewhere you like.  Maybe MO2's tools folder?  Your own special hidey hole?
+Put the exe somewhere you like.  Maybe MO2's tools folder?  Your own special hidey hole?
+
+It will create a few files nearby itself, so it is good to put it within its own folder.
 
 # Run Synthesis
 You're ready to run Synthesis!
