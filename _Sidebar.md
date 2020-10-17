@@ -1,9 +1,7 @@
 * [[Home]]
 * Overview
   * [[Installation]]
-* Users
-  * [[Add Patchers]]
-  * [[Generate a Patch]]
+  * [[Typical Usage]]
 * Developers
   * [[Create a Mutagen Patcher]]
   * [[CLI Specification]]
