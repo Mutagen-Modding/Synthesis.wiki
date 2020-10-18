@@ -23,6 +23,6 @@ You're ready to run Synthesis!
 ![Typical Usage](https://i.imgur.com/Wj2fGaF.gif)
 
 ## Are You a User?
-[[Add Patchers]] and then [[Generate a Patch]]
+Check out the [[Typical Usage]]
 ## Are You a Developer?
 [[Create a Mutagen Patcher]]
