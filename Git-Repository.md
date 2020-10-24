@@ -71,7 +71,7 @@ Pros:
 - Get the latest features/fixes/optimizations right as they come out
 
 Cons:
-- The resulting patch might change at any time if a patcher updates and changes its logic.  If you want a consistent patch every time you run, you don't want to use this option.
+- The resulting patch might change at any time if a patcher updates and changes its logic.  **If you want a consistent patch every time you run, you don't want to use this option.**
 
 #### Tag
 ![](https://i.imgur.com/i5JWbGB.png)
