@@ -1,3 +1,4 @@
+# Git Repository Patcher
 **This is the recommended patcher type for typical users.**
 
 This type latches on to a patcher accessible via a Git Repository address (usually hosted on something like Github.com).  ****It will clone the code and build the exe to run locally on your machine****.  It only supports Mutagen-based projects.
