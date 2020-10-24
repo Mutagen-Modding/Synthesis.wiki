@@ -88,7 +88,7 @@ Cons:
 #### Branch
 ![](https://i.imgur.com/GzAeLBC.png)
 
-Patcher developers can create temporary "branches" of code to test new features or contain the latest experimental code that might not be ready to release.  A user can latch on and use the code from any branches the patcher developer has created.  Thus, if talking with a patcher developer and they tell you to try out their experimental code, you can easily swap over and use it by 
+Patcher developers can create temporary "branches" of code to test new features or contain the latest experimental code that might not be ready to release.  A user can latch on and use the code from any branches the patcher developer has created.  If talking with a patcher developer and they tell you to try out their experimental code, you can easily swap over and use it by specifying the branch name they are working on.
 
 Pros:
 - Ability to swap to experimental versions of a patcher that don't have explicit tagged releases yet
