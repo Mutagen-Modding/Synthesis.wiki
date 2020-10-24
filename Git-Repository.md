@@ -5,6 +5,8 @@ There are several patcher types you can choose.  This section will go over each 
 
 This type latches on to a patcher accessible via a Git Repository address (usually hosted on something like Github.com).  ****It will clone the code and build the exe to run locally on your machine****.  It only supports Mutagen-based projects.
 
+![](https://i.imgur.com/DdgARsi.png)
+
 ## Goals and Reasons to Choose
 Because it builds code on your machine, it has a few upsides:
 - Can automatically update to the latest version of a patcher's code.
@@ -16,12 +18,15 @@ Because it builds code on your machine, it has a few upsides:
 - Project within the repository to use (a repository could have multiple patchers, for example)
 
 ## Patcher Browser
-Alternatively, you can make use of the "Browse" feature, which lists a whole load of patchers that were automatically located on Github.  This will fill in all the above details for you, and add the patcher.
+Alternatively, you can make use of the "Browse" feature, which lists a whole load of patchers that were automatically located on Github.
 
 ![](https://i.imgur.com/S0JsBgV.png)
 
+To get to the Patcher browser, click and add a new Git Repository Patcher at the top left, and then go to the Browse tab.
+
 ## Versioning
 Git Repository Patchers have the unique capability of being able to control what code you want to use for a patcher.
+
 ![](https://i.imgur.com/DpcHKDN.png)
 
 Some of these concepts relate closely to Git concepts.
