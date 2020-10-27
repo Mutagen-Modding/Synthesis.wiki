@@ -6,6 +6,8 @@ Synthesis provides bootstrapping functionality to get new Mutagen patchers off t
 
 These systems can be found by creating a new [Local Solution patcher](https://github.com/Noggog/Synthesis/wiki/Local-Solution-%28Dev%29), which is the preferred patcher type for developers.
 
+![](https://i.imgur.com/06H1CRa.png)
+
 There is a few options available when creating a new Solution Patcher:
 - New Solution and Project (for brand new setups)
 - New Project (for adding another patcher to an existing repository)
