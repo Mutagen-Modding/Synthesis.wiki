@@ -16,7 +16,22 @@ The basic input required is:
 - A dropdown of related projects will populate, of which one should be chosen.
 
 ## New Patcher Wizard
+Synthesis is able to construct new patcher projects for you that contain a lot of starting frameworks and default settings.
 
+![](https://i.imgur.com/06H1CRa.png)
+
+It is able to construct whole Solutions from scratch, or add a new project to an existing solution, or latch onto existing projects.
+
+## Patcher Settings
+A patcher has a Synthesis specific meta file where you can specify patcher description, among other things.  The Solution Patcher has built in GUI controls for modifying/creating this file:
+
+![](https://i.imgur.com/mTJevUM.png)
+
+Settings you can modify:
+- Patcher display name
+- One line description
+- Multi-line extended description
+- Whether to show in the [patcher browser](https://github.com/Noggog/Synthesis/wiki/Git-Repository#patcher-browser) by default
 
 ## Patcher Browser Compatibility
 
