@@ -11,4 +11,5 @@
   * [[Create a Mutagen Patcher]]
   * [[Running Your Patcher]]
   * [[Cloning an Existing Patcher]]
+  * [[Non-Mutagen Patchers]]
   * [[CLI Specification]]
