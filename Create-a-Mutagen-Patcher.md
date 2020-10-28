@@ -21,6 +21,46 @@ When creating a new patcher, Synthesis will construct and set up several default
 - Default gitignore
 - Hides/upgrades some specific error types
 
-## Initial Customization
-### 
+## Locating the Code
+The Local Solution Patcher can open your preferred IDE, or you can navigate and open the solution yourself.
 
+A patcher project should have a `Program.cs` file with the initial Synthesis bootstrapping code already in place.
+
+```csharp
+public static int Main(string[] args)
+{
+    return SynthesisPipeline.Instance.Patch<ISkyrimMod, ISkyrimModGetter>(
+        args: args,
+        patcher: RunPatch,
+        userPreferences: new UserPreferences()
+        {
+             ActionsForEmptyArgs = new RunDefaultPatcher()
+             {
+                 IdentifyingModKey = "YourPatcher.esp",
+                 TargetRelease = GameRelease.SkyrimSE
+             }
+        });
+}
+
+public static void RunPatch(SynthesisState<ISkyrimMod, ISkyrimModGetter> state)
+{
+    //Your code here!
+}
+```
+
+The main function calls Synthesis bootstrapping code that listens for commands from the Synthesis pipeline and calls your RunPatch code when appropriate.
+
+## Customization
+Patchers that are listed on the store use a meta json file to specify some customization.  The Local Solution Patcher can modify this file for you in the GUI itself.
+
+![](https://i.imgur.com/iA9DR89.png)
+
+- Display Name
+- One line description
+- Long description
+- Whether to show in the store by default
+
+## More Topics
+[[Coding Your Patcher]]
+
+[[Running Your Patcher]]
