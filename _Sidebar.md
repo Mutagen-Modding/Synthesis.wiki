@@ -10,6 +10,7 @@
 * Developers
   * [[Create a Mutagen Patcher]]
   * [[Running Your Patcher]]
-  * [[Cloning an Existing Patcher]]
+  * [[Coding Your Patcher]]
+  * [[Publishing Your Patcher]]
   * [[Non-Mutagen Patchers]]
   * [[CLI Specification]]
