@@ -9,9 +9,9 @@
   * [[Code Snippet]]
 * Developers
   * [[Create a Mutagen Patcher]]
-  * [[Coding Your Patcher]]
-  * [[Running Your Patcher]]
+  * [[Coding a Patcher]]
+  * [[Running a Patcher]]
   * [[Extra Input]]
-  * [[Publishing Your Patcher]]
+  * [[Publishing a Patcher]]
   * [[Non-Mutagen Patchers]]
   * [[CLI Specification]]
