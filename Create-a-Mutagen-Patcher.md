@@ -61,6 +61,6 @@ Patchers that are listed on the store use a meta json file to specify some custo
 - Whether to show in the store by default
 
 ## More Topics
-[[Coding Your Patcher]]
+[[Coding a Patcher]]
 
-[[Running Your Patcher]]
+[[Running a Patcher]]
