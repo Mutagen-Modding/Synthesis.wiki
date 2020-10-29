@@ -8,7 +8,7 @@
   * [[Local Solution (Dev)]]
   * [[Code Snippet]]
 * Developers
-  * [[Create a Mutagen Patcher]]
+  * [[Create a Patcher]]
   * [[Coding a Patcher]]
   * [[Running a Patcher]]
   * [[Extra Input]]
