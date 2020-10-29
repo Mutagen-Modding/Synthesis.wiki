@@ -11,6 +11,7 @@
   * [[Create a Mutagen Patcher]]
   * [[Coding Your Patcher]]
   * [[Running Your Patcher]]
+  * [[Extra Input]]
   * [[Publishing Your Patcher]]
   * [[Non-Mutagen Patchers]]
   * [[CLI Specification]]
