@@ -13,5 +13,4 @@
   * [[Running a Patcher]]
   * [[Extra Input]]
   * [[Publishing a Patcher]]
-  * [[Non-Mutagen Patchers]]
-  * [[CLI Specification]]
+  * [[Non Mutagen Patchers and the CLI]]
