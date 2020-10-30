@@ -1,12 +1,17 @@
-# Synthesis
-**Synthesis is a flexible patcher pipeline system.** Its intention is to be able to support any patcher program, regardless of what language it is written in, as long as it conforms to [some standards](https://github.com/Noggog/Synthesis/wiki/CLI-Specification).
+**Synthesis is a flexible patcher pipeline system.** Its intention is to be able to support any patcher program, regardless of what language it is written in, as long as it conforms to [some standards](https://github.com/Noggog/Synthesis/wiki/Non-Mutagen-Patchers-and-the-CLI).
 
 In addition to the pipeline "specifications", Synthesis also offers an accompanying GUI.
 
-### For Users:
+![](https://camo.githubusercontent.com/14645a017d60cc52ae0154e60e512eadf7f75c92/68747470733a2f2f692e696d6775722e636f6d2f576a32664761462e676966)
+
+# For Users:
 Easily add patchers and run patcher pipelines on your game.  
 
-### For Developers:
-Utilize development tools are geared towards creating Mutagen patchers, specifically. Just to reiterate, any non-Mutagen patcher program is also able to be run by Synthesis; It just doesn't offer any specialized tooling for developing those.
+[[Installation]]
 
-### Useful First Links
+[[Typical Usage]]
+
+# For Developers:
+Utilize development tools to help you create Mutagen patchers from scratch easily
+
+[[Create a Patcher]]
