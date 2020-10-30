@@ -33,7 +33,7 @@ Git is essentially a code saving tool, with the ability to easily see changes an
 
 To save your code, you will want to make a commit
 
-![](https://i.imgur.com/5BkGCNR.gif)
+![](https://i.imgur.com/kBWf1Go.gif)
 
 In the center, you will notice a `WIP` section, which means you have code that is not saved.
 
