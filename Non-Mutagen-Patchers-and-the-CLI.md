@@ -2,12 +2,11 @@ Most of the documentation so far has been focused on making Mutagen-based patche
 
 # General Workflow
 - Synthesis will pass you command line instructions
-- A previous patch file may be given, which should be built on top of
-- A path will be given to place your results to
-- Do your logic and export
+- A previous patch file path may be given, which should be built on top of
+- A path will be given to export your results to
 - Shut down
 
-# Taking Instructions from CLI
+# Run Patcher CLI
 The Synthesis pipeline passes in [command line arguments](https://github.com/Noggog/Synthesis/blob/release/Synthesis.Bethesda/CLI/RunSynthesisPatcher.cs) to request a patch to be made. 
 - `-s`/`--SourcePath`: Optional path to the previous patch file to build onto
 - `-o`/`--OutputPath`: Path an output patch is expected to be written to
