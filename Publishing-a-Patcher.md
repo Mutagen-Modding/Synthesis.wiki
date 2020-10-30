@@ -2,8 +2,8 @@ Once you have a patcher that you want to share with the world, there are a few o
 
 # Upload to Github
 Uploading to Github is the preferred route for publishing a patcher.
-- Easy versioning via [tags](https://github.com/Noggog/Synthesis/wiki/Git-Repository#tag)
-- Easy exposure of "experimental" versions to willing users via [branches](https://github.com/Noggog/Synthesis/wiki/Git-Repository#branch)
+- Easy versioning via [tags](https://github.com/Noggog/Synthesis/wiki/Publishing-a-Patcher#versioned-tags-to-mark-releases)
+- Easy exposure of "experimental" versions to willing users via [branches](https://github.com/Noggog/Synthesis/wiki/Publishing-a-Patcher#branches)
 - Gives your end users ability to [upgrade to newer Mutagen/Synthesis versions](https://github.com/Noggog/Synthesis/wiki/Git-Repository#mutagensynthesis-version) without bugging you
 - Will hook in to [systems](https://github.com/Noggog/Synthesis/issues/42) to improve overall patching speed, that will be developed in the future
 - Source code is viewable, and people can help improve it with PRs
