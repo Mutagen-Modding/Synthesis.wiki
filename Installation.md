@@ -9,7 +9,7 @@ https://dotnet.microsoft.com/download
 Installing just the .NET Core Runtime will let you open Synthesis, but it will not be able to build patchers and run them.  **The SDK is required for the whole pipeline to work as intended.**
 
 # Restart
-It's usually a good idea to restart after installing DotNet SDK.  Helps things settle in.
+It's usually a good idea to restart your computer after installing DotNet SDK.  Helps things settle in.
 
 # Download Synthesis
 Currently the place to go is [the release page](https://github.com/Noggog/Synthesis/releases)
