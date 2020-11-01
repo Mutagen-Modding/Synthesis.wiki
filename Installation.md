@@ -28,4 +28,4 @@ You're ready to run Synthesis!
 ## Are You a User?
 Check out the [[Typical Usage]]
 ## Are You a Developer?
-[[Create a Mutagen Patcher]]
+[[Create a Patcher]]
