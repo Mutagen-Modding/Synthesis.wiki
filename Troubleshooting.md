@@ -1,4 +1,6 @@
-# Could not load file or assembly `Mutagen.Bethesda.Synthesis`
+# Could not load file or assembly
+Could not load file or assembly `Mutagen.Bethesda.Synthesis`
+
 This sometimes is caused by a mismatch between 32-bit and 64-bit DotNet SDK installations.
 
 It is recommended to uninstall all DotNet SDKs, and install only 64-bit.
