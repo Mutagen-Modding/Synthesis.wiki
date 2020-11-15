@@ -8,6 +8,11 @@ Uploading to Github is the preferred route for publishing a patcher.
 - Will hook in to [systems](https://github.com/Noggog/Synthesis/issues/42) to improve overall patching speed, that will be developed in the future
 - Source code is viewable, and people can help improve it with PRs
 
+## Some Resources
+If you're new to Git, don't worry.  This wiki page should go over the gritty details you specifically need to get up and running.
+
+If you want to learn more about Git in general, though, there are a lot of [resources online](https://www.gitkraken.com/learn/git/tutorials).
+
 ## How to Upload
 - Create a Github Account
 - Find your preferred Git tool
