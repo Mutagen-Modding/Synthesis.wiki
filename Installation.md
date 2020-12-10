@@ -4,7 +4,7 @@ https://dotnet.microsoft.com/download
 
 **Be sure to choose .NET Core SDK:**
 
-![Highlight of the download you should choose](https://i.imgur.com/MpieDF0.png)
+![Highlight of the download you should choose](https://i.imgur.com/B8Ta88Q.png)
 
 Installing just the .NET Core Runtime will let you open Synthesis, but it will not be able to build patchers and run them.  **The SDK is required for the whole pipeline to work as intended.**
 
