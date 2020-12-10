@@ -1,12 +1,12 @@
-# Install .NET Core SDK
+# Install .NET 5.0 SDK
 A good place to go for this is:
 https://dotnet.microsoft.com/download
 
-**Be sure to choose .NET Core SDK:**
+**Be sure to choose .NET 5.0 SDK:**
 
 ![Highlight of the download you should choose](https://i.imgur.com/B8Ta88Q.png)
 
-Installing just the .NET Core Runtime will let you open Synthesis, but it will not be able to build patchers and run them.  **The SDK is required for the whole pipeline to work as intended.**
+Installing just the .NET 5.0 Runtime will let you open Synthesis, but it will not be able to build patchers and run them.  **The SDK is required for the whole pipeline to work as intended.**
 
 # Restart
 It's usually a good idea to restart your computer after installing DotNet SDK.  Helps things settle in.
