@@ -2,7 +2,7 @@
 * Overview
   * [[Installation]]
   * [[Typical Usage]]
-  * [[Troubleshooting]]
+  * [[FAQ and Troubleshooting]]
 * Patcher Types
   * [[Git Repository]]
   * [[External Program]]
