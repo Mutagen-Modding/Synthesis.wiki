@@ -1,4 +1,4 @@
-**Synthesis is a flexible patcher pipeline system.** Its intention is to be able to support any patcher program, regardless of what language it is written in, as long as it conforms to [some standards](https://github.com/Noggog/Synthesis/wiki/Non-Mutagen-Patchers-and-the-CLI).
+**Synthesis is a flexible patcher pipeline system.** Its intention is to be able to support any patcher program, regardless of what language it is written in, as long as it conforms to [some standards](https://github.com/Mutagen-Modding/Synthesis/wiki/Non-Mutagen-Patchers-and-the-CLI).
 
 In addition to the pipeline "specifications", Synthesis also offers an accompanying GUI.
 

@@ -4,7 +4,7 @@
 ## Solution Patcher
 Synthesis provides bootstrapping functionality to get new Mutagen patchers off the ground fairly easily.
 
-These systems can be found by creating a new [Local Solution patcher](https://github.com/Noggog/Synthesis/wiki/Local-Solution-%28Dev%29), which is the preferred patcher type for developers.
+These systems can be found by creating a new [Local Solution patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution-%28Dev%29), which is the preferred patcher type for developers.
 
 ![](https://i.imgur.com/06H1CRa.png)
 
@@ -17,7 +17,7 @@ When creating a new patcher, Synthesis will construct and set up several default
 - Creates a solution
 - Creates a project, with both Synthesis and Mutagen imported
 - Creates a default main method, which is hooked into the standard Synthesis pipeline.
-- Enables [nullability compiler features](https://github.com/Noggog/Mutagen/wiki/Classes%2C-Interfaces%2C-and-Record-Presence#nullability-to-indicate-record-presence), which are very important when utilizing Mutagen
+- Enables [nullability compiler features](https://github.com/Mutagen-Modding/Mutagen/wiki/Classes%2C-Interfaces%2C-and-Record-Presence#nullability-to-indicate-record-presence), which are very important when utilizing Mutagen
 - Default gitignore
 - Hides/upgrades some specific error types
 

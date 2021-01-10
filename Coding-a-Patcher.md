@@ -1,5 +1,5 @@
 # Starting Setup
-If you used a Local [Solution Patcher](https://github.com/Noggog/Synthesis/wiki/Local-Solution-%28Dev%29) to [[Create a Mutagen Patcher]], then you will have a project that has a minimal basic setup:
+If you used a Local [Solution Patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution-%28Dev%29) to [[Create a Mutagen Patcher]], then you will have a project that has a minimal basic setup:
 
 ```csharp
 public static int Main(string[] args)
@@ -34,8 +34,8 @@ Whatever changes you want to be made should be applied to the state's PatchMod o
 # Synthesis State Object
 The state object given to your RunPatch contains several important objects:
 - PatchMod: The export patch mod object that all changes should be applied to
-- [LoadOrder](https://github.com/Noggog/Mutagen/wiki/Load-Orders-and-Winning-Overrides):  Object containing all the readonly mod objects on the load order
-- [LinkCache](https://github.com/Noggog/Mutagen/wiki/LinkCache%3A-Record-Lookup):  Link Cache created from the load order
+- [LoadOrder](https://github.com/Mutagen-Modding/Mutagen/wiki/Load-Orders-and-Winning-Overrides):  Object containing all the readonly mod objects on the load order
+- [LinkCache](https://github.com/Mutagen-Modding/Mutagen/wiki/LinkCache%3A-Record-Lookup):  Link Cache created from the load order
 - ExtraSettingsDataPath:  Path where any custom [[Extra Input]] will be located
 
 # Typical Simple Code
@@ -59,8 +59,8 @@ foreach (var npcGetter in state.LoadOrder.PriorityOrder.Npc().WinningOverrides()
 The above code will shrink any Goblin-named NPCs
 
 Two good resources for learning further details:
-- A large catalogue of [existing patchers](https://github.com/Noggog/Synthesis/network/dependents?package_id=UGFja2FnZS0xMzg1MjY1MjYz) to look at for examples
-- In-depth Mutagen documentation found on the [Mutagen wiki](https://github.com/Noggog/Mutagen/wiki).
+- A large catalogue of [existing patchers](https://github.com/Mutagen-Modding/Synthesis/network/dependents?package_id=UGFja2FnZS0xMzg1MjY1MjYz) to look at for examples
+- In-depth Mutagen documentation found on the [Mutagen wiki](https://github.com/Mutagen-Modding/Mutagen/wiki).
 
 # User Preferences
 The UserPreferences have an important default of `ActionsForEmptyArgs` which determines what will happen when your patcher is run outside the patcher pipeline.  This is where you set what name you want to give the patch created when running straight from the IDE, as well as the target GameRelease:

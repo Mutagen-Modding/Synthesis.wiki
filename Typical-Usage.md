@@ -8,7 +8,7 @@ There are a few alternatives, but the one recommended for new users is the Git R
 
 ![Git Repository Patcher](https://i.imgur.com/LP2Q9jy.png)
 
-You can read about the other types of patchers [here](https://github.com/Noggog/Synthesis/wiki/Patcher-Types).
+You can read about the other types of patchers [here](https://github.com/Mutagen-Modding/Synthesis/wiki/Patcher-Types).
 
 ## Locate a Patcher
 You can either look around in the wild yourself, or you can make use of the built in list of existing patchers.  Within a `Git Repository` patcher, there is a `Browse` section with an automatically populated list:

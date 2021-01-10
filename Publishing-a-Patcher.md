@@ -2,10 +2,10 @@ Once you have a patcher that you want to share with the world, there are a few o
 
 # Upload to Github
 Uploading to Github is the preferred route for publishing a patcher.
-- Easy versioning via [tags](https://github.com/Noggog/Synthesis/wiki/Publishing-a-Patcher#versioned-tags-to-mark-releases)
-- Easy exposure of "experimental" versions to willing users via [branches](https://github.com/Noggog/Synthesis/wiki/Publishing-a-Patcher#branches)
-- Gives your end users ability to [upgrade to newer Mutagen/Synthesis versions](https://github.com/Noggog/Synthesis/wiki/Git-Repository#mutagensynthesis-version) without bugging you
-- Will hook in to [systems](https://github.com/Noggog/Synthesis/issues/42) to improve overall patching speed, that will be developed in the future
+- Easy versioning via [tags](https://github.com/Mutagen-Modding/Synthesis/wiki/Publishing-a-Patcher#versioned-tags-to-mark-releases)
+- Easy exposure of "experimental" versions to willing users via [branches](https://github.com/Mutagen-Modding/Synthesis/wiki/Publishing-a-Patcher#branches)
+- Gives your end users ability to [upgrade to newer Mutagen/Synthesis versions](https://github.com/Mutagen-Modding/Synthesis/wiki/Git-Repository#mutagensynthesis-version) without bugging you
+- Will hook in to [systems](https://github.com/Mutagen-Modding/Synthesis/issues/42) to improve overall patching speed, that will be developed in the future
 - Source code is viewable, and people can help improve it with PRs
 
 ## Some Resources
@@ -81,4 +81,4 @@ User's Perspective:
 ![](https://i.imgur.com/GzAeLBC.png)
 
 # Build Executable
-You can also build an executable, and distribute the `exe` directly for users.  They would then add it as an [External Program Patcher](https://github.com/Noggog/Synthesis/wiki/External-Program)
+You can also build an executable, and distribute the `exe` directly for users.  They would then add it as an [External Program Patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/External-Program)

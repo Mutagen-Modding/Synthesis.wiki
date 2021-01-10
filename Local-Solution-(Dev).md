@@ -31,11 +31,11 @@ Settings you can modify:
 - Patcher display name
 - One line description
 - Multi-line extended description
-- Whether to show in the [patcher browser](https://github.com/Noggog/Synthesis/wiki/Git-Repository#patcher-browser) by default
+- Whether to show in the [patcher browser](https://github.com/Mutagen-Modding/Synthesis/wiki/Git-Repository#patcher-browser) by default
 
 ## Patcher Browser Compatibility
 
-Synthesis supports an automatically populated [patcher browser](https://github.com/Noggog/Synthesis/wiki/Git-Repository#patcher-browser).  In order to be found/listed there are a few requirements:
+Synthesis supports an automatically populated [patcher browser](https://github.com/Mutagen-Modding/Synthesis/wiki/Git-Repository#patcher-browser).  In order to be found/listed there are a few requirements:
 - Part of a git repository uploaded to GitHub.com
 - Solution is top level
 - At least one patcher project which imports the `Mutagen.Bethesda.Synthesis` NuGet package

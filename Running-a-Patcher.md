@@ -1,14 +1,14 @@
 While developing a patcher, you will want to be able to run your code, debug, and see results.
 
 # Directly
-Assuming your patcher has defined `ActionsForEmptyArgs` [User Preferences](https://github.com/Noggog/Synthesis/wiki/Coding-a-Patcher#user-preferences), the patcher will run if no arguments are passed in.  This means you can run your patcher straight from your IDE or command line.
+Assuming your patcher has defined `ActionsForEmptyArgs` [User Preferences](https://github.com/Mutagen-Modding/Synthesis/wiki/Coding-a-Patcher#user-preferences), the patcher will run if no arguments are passed in.  This means you can run your patcher straight from your IDE or command line.
 
 Notes:
 - The output filename will be whatever you set in your `ActionsForEmptyArgs` object, **not** under `Synthesis.esp`
 - If no `ActionsForEmptyArgs` is defined, then this mode will not be able to run.
 
 # Synthesis GUI
-Patcher solutions can be run from inside the Synthesis GUI, by adding them as a Synthesis patcher.  The recommended type is [Solution](https://github.com/Noggog/Synthesis/wiki/Local-Solution-%28Dev%29) patchers, but [External Program](https://github.com/Noggog/Synthesis/wiki/External-Program) can be used, too.
+Patcher solutions can be run from inside the Synthesis GUI, by adding them as a Synthesis patcher.  The recommended type is [Solution](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution-%28Dev%29) patchers, but [External Program](https://github.com/Mutagen-Modding/Synthesis/wiki/External-Program) can be used, too.
 
 Notes:
 - Lets you run your in-development patcher alongside several other patchers to see their combined results
@@ -17,7 +17,7 @@ Notes:
 # Side Testing Environment
 Both of the above routes will by default run against your default Plugins.txt and Data folder, which may or may not contain content you want to test against.   One route for testing against a specific load order is to set up a secondary side `Data` folder and `Plugins.txt` load order file.
 
-To tell your patcher to latch onto that side environment, you can utilize the [CLI Arguments](https://github.com/Noggog/Synthesis/wiki/CLI-Specification) to give it the details to use.  Here is an example set of arguments:
+To tell your patcher to latch onto that side environment, you can utilize the [CLI Arguments](https://github.com/Mutagen-Modding/Synthesis/wiki/CLI-Specification) to give it the details to use.  Here is an example set of arguments:
 
 ```
 run-patcher --GameRelease SkyrimSE --DataFolderPath "Path/To/Side/Data"
