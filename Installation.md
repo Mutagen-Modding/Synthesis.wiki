@@ -12,7 +12,7 @@ Installing just the .NET 5.0 Runtime will let you open Synthesis, but it will no
 It's usually a good idea to restart your computer after installing DotNet SDK.  Helps things settle in.
 
 # Download Synthesis
-Currently the place to go is [the release page](https://github.com/Noggog/Synthesis/releases)
+Currently the place to go is [the release page](https://github.com/Mutagen-Modding/Synthesis/releases)
 
 On the latest release, download _just_ the **Synthesis.exe** file.  The other files are not needed.
 
