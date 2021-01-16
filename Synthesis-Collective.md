@@ -11,7 +11,7 @@ Be aware that a patcher added to the Collective is then **under full ownership o
 
 The original author remains the main head of any given patcher as long as they wish.  The goal of the collective is to provide maintenance and bugfix support rather than take over and reimagine any given patcher.  Small features might be added by popular community demand if the original author is absent.
 
-An author may be blocked access to the patcher they contributed is in the case of intentional sabotage (wiping commits, etc).
+An author may be blocked access to the patcher they added in the case of intentional sabotage (wiping commits, etc).
 
 ## Is the Collective a good fit for you and your patcher?
 - Is maintenance/small fixes not of interest to you?
