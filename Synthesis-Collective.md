@@ -1,0 +1,32 @@
+[The Synthesis Collective](https://github.com/Synthesis-Collective)
+
+This is an organization housing patchers written and maintained by the community.  
+
+**Its main goal is to relieve patcher developers from maintenance work.**  The community driven team can help maintain/approve small fixes to the collection, without needing to funnel every action through a single person.  Each patcher retains the original authors as explicit collaborators who have full read/write access.  Additionally, a small team also has access to all repos within the collective, which allows them to also make/approve fixes/tweaks to any given patcher.
+
+The organization may evolve over time, but these general ideals will remain steady.
+
+## Ownership
+Be aware that a patcher added to the Collective is then **under full ownership of the Collective**, which follows a Cathedral ideal.  An original author cannot forcefully request a patcher be removed from the Collective and transferred back to them, or deleted.  They of course are able to fork the patcher and deviate from there as they wish.
+
+The original author remains the main head of any given patcher as long as they wish.  The goal of the collective is to provide maintenance and bugfix support rather than take over and reimagine any given patcher.  Small features might be added by popular community demand if the original author is absent.
+
+An author may be blocked access to the patcher they contributed is in the case of intentional sabotage (wiping commits, etc).
+
+## Is the Collective a good fit for you and your patcher?
+- Is maintenance/small fixes not of interest to you?
+- Have you moved on to other projects?
+- Is an iron grip on your code not too important to you?
+- Do you care about Cathedral ideals, and want your patcher to outlive you and your modding days?
+
+Then the Collective might be a good option to consider.
+
+## How to become part of the Collective
+- Request membership to the Collective.  This will give you no real power, by default.
+- Transfer your repository to the Collective.  (Main Github Repo Page -> Settings -> Options -> Scroll down -> Transfer Ownership to `Synthesis-Collective`)
+- You will automatically be added as a collaborator (full read/write access) to the transferred repository
+- You can fork your own copy if you wish, or just work directly on the main repo that now lives within the Collective.
+- If you do not fork, all links to your previous repo's location will automatically redirect to the collective's copy.
+
+
+More questions?  Swing by the [Discord](https://discord.gg/GdKZ3SH) and chat!
