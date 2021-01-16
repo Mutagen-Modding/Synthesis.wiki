@@ -12,6 +12,7 @@
   * [[Create a Patcher]]
   * [[Coding a Patcher]]
   * [[Running a Patcher]]
+  * [[Synthesis Collective]]
   * [[Extra Input]]
   * [[Publishing a Patcher]]
   * [[Non Mutagen Patchers and the CLI]]
