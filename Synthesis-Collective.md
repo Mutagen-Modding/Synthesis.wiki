@@ -1,6 +1,6 @@
 [The Synthesis Collective](https://github.com/Synthesis-Collective)
 
-This is an organization housing patchers written and maintained by the community.  
+This is a side organization related to Synthesis, which houses patchers written and maintained by the community.  
 
 **Its main goal is to relieve patcher developers from maintenance work.**  The community driven team can help maintain/approve small fixes to the collection, without needing to funnel every action through a single person.  Each patcher retains the original authors as explicit collaborators who have full read/write access.  Additionally, a small team also has access to all repos within the collective, which allows them to also make/approve fixes/tweaks to any given patcher.
 
