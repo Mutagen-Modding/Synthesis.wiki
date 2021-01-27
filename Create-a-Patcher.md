@@ -1,4 +1,4 @@
-## Install IDE
+## Install an IDE
 **Be sure to install an [IDE](https://visualstudio.microsoft.com/vs/community/) for C# development!** You will also need the [DotNet SDK](https://dotnet.microsoft.com/download), but this should come with the IDE.
 
 ## Solution Patcher
