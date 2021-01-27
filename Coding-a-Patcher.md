@@ -1,5 +1,5 @@
 # Starting Setup
-If you used a Local [Solution Patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution-%28Dev%29) to [[Create a Mutagen Patcher]], then you will have a project that has a minimal basic setup:
+If you used a Local [Solution Patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution-%28Dev%29) to [[Create a Patcher]], then you will have a project that has a minimal basic setup:
 
 ```csharp
 public static int Main(string[] args)
