@@ -20,13 +20,13 @@ Put the exe somewhere you like.  Maybe MO2's tools folder?  Your own special hid
 
 It will create a few files nearby itself, so it is good to put it within its own folder.
 
+## Using MO2?
+Make sure to pick up v2.4 or newer
+
 # Run Synthesis
 You're ready to run Synthesis!
 
 ![Typical Usage](https://i.imgur.com/Wj2fGaF.gif)
-
-## Are You using Mo2?
-Make sure to pick up v2.4 or newer
 
 ## Are You a User?
 Check out the [[Typical Usage]]
