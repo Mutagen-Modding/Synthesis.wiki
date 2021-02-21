@@ -25,6 +25,9 @@ You're ready to run Synthesis!
 
 ![Typical Usage](https://i.imgur.com/Wj2fGaF.gif)
 
+## Are You using Mo2?
+Make sure to pick up v2.4 or newer
+
 ## Are You a User?
 Check out the [[Typical Usage]]
 ## Are You a Developer?
