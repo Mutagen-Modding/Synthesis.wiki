@@ -16,9 +16,7 @@ Currently the place to go is [the release page](https://github.com/Mutagen-Moddi
 
 On the latest release, download _just_ the **Synthesis.zip** file.  The other files are not needed.
 
-Unzip the archive somewhere you like.  Maybe MO2's tools folder?  Your own special hidey hole?
-
-Make sure you bring along ALL the files within the zip, not just `Synthesis.exe`
+Unzip the archive somewhere you like.  Make sure you bring along ALL the files within the zip, not just `Synthesis.exe`
 
 It will create a few files nearby itself, so it is good to put it within its own folder.
 
