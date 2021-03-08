@@ -8,7 +8,7 @@ The profile area has a dedicated button for exporting a copy of your Synthesis s
 You can then give others those settings instead, which will have a few tweaks to help ensure they get the same setup you intended to pass on to them.
 
 ## Automatic Update Settings Turned Off
-All automatic update settings, such as following the target branch's latest commit automatically, are turned off.
+All automatic update settings are turned off, such as following the target branch's latest commit automatically.
 
 This helps prevent people from opening your settings, only to get a setup that wasn't exactly what you were using when you created the settings.
 
