@@ -16,3 +16,5 @@
   * [[Publishing a Patcher]]
   * [[Synthesis Collective]]
   * [[Non Mutagen Patchers and the CLI]]
+* Other
+  * [[Sharing Your Setup]]
