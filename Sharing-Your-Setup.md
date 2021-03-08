@@ -10,7 +10,7 @@ You can then give others those settings instead, which will have a few tweaks to
 ## Automatic Update Settings Turned Off
 All automatic update settings are turned off, such as following the target branch's latest commit automatically.
 
-This helps prevent people from opening your settings, only to get a setup that wasn't exactly what you were using when you created the settings.
+This helps ensure people download the same version you were using at the time of export, without any unexpected auto updates.
 
 ## Lock To Current Versioning Turned On
 There is a setting in the profile area named "Lock to Current Versioning".  This is turned on, which blocks interaction with any versioning settings, and hides all blue update arrows.  This helps discourage users that might be tempted to just click all the update buttons as soon as they open Synthesis.
