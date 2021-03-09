@@ -28,7 +28,11 @@ You're ready to run Synthesis!
 
 ![Typical Usage](https://i.imgur.com/Wj2fGaF.gif)
 
+## Having SDK Problems?
+Check out the [FAQ on the topic](https://github.com/Mutagen-Modding/Synthesis/discussions/135)
+
 ## Are You a User?
 Check out the [[Typical Usage]]
+
 ## Are You a Developer?
 [[Create a Patcher]]
