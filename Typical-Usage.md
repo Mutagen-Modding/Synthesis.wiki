@@ -16,9 +16,9 @@ You can either look around in the wild yourself, or you can make use of the buil
 ![Patcher Browser](https://i.imgur.com/63IgcRf.png)
 
 # Customizing Patcher Input
-Some patchers either require extra input, or offer customization options via extra settings file.  In the future, this may be added to the GUI, but for now the settings files are located in a folder next to the exe.
+Some patchers either require extra input, or offer customization options.  Some use the settings panel within Synthesis itself, while others use extra json files.
 
-The settings files for any give patcher can be found:
+The settings files for a given patcher can be found in:
 
 **[Path To The Synthesis Exe]/Data/[Patcher Name]/**
 
