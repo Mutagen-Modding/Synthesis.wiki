@@ -7,7 +7,6 @@
   * [[Git Repository]]
   * [[External Program]]
   * [[Local Solution (Dev)]]
-  * [[Code Snippet]]
 * Developers
   * [[Create a Patcher]]
   * [[Coding a Patcher]]
