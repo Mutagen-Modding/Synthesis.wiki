@@ -2,6 +2,7 @@
 * Overview
   * [[Installation]]
   * [[Typical Usage]]
+  * [[Antivirus Interference]]
   * [[FAQ and Troubleshooting]]
 * Patcher Types
   * [[Git Repository]]
