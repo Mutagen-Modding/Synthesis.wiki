@@ -60,6 +60,7 @@ Use the settings class in your code:
 // Define a variable to hold the settings
 static Lazy<TestSettings> Settings = null!;
 
+// The typical synthesis bootstrap code
 public static Task<int> Main(string[] args)
 {
     return SynthesisPipeline.Instance
