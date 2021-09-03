@@ -2,22 +2,15 @@
 If you used a Local [Solution Patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution-%28Dev%29) to [[Create a Patcher]], then you will have a project that has a minimal basic setup:
 
 ```csharp
-public static int Main(string[] args)
+public static async Task<int> Main(string[] args)
 {
-    return SynthesisPipeline.Instance.Patch<ISkyrimMod, ISkyrimModGetter>(
-        args: args,
-        patcher: RunPatch,
-        userPreferences: new UserPreferences()
-        {
-             ActionsForEmptyArgs = new RunDefaultPatcher()
-             {
-                 IdentifyingModKey = "YourPatcher.esp",
-                 TargetRelease = GameRelease.SkyrimSE
-             }
-        });
+    return await SynthesisPipeline.Instance
+        .AddPatch<ISkyrimMod, ISkyrimModGetter>(RunPatch)
+        .SetTypicalOpen(GameRelease.SkyrimSE, "YourPatcher.esp")
+        .Run(args);
 }
 
-public static void RunPatch(SynthesisState<ISkyrimMod, ISkyrimModGetter> state)
+public static void RunPatch(IPatcherState<ISkyrimMod, ISkyrimModGetter> state)
 {
     //Your code here!
 }
