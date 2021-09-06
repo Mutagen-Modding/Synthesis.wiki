@@ -8,6 +8,9 @@ https://dotnet.microsoft.com/download
 
 Installing just the .NET 5.0 Runtime will let you open Synthesis, but it will not be able to build patchers and run them.  **The SDK is required for the whole pipeline to work as intended.**
 
+### Do NOT install/uninstall multiple SDKs repeatedly
+If after installing the .NET 5.0 SDK as instructed above it doesn't work, try following [this FAQ first](https://github.com/Mutagen-Modding/Synthesis/discussions/135)
+
 # Restart
 It's usually a good idea to restart your computer after installing DotNet SDK.  Helps things settle in.
 
