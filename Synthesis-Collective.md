@@ -21,6 +21,9 @@ An author may be blocked access to the patcher they added in the case of intenti
 
 Then the Collective might be a good option to consider.
 
+## Do you have to put patchers in the Collective to contribute?
+No!  You can contribute to the patchers within the Collective and improve them, while also having your own personal patchers under your own github name.   Moving any patchers to the Collective is a 100% separate and voluntary action.
+
 ## How to become part of the Collective
 - Request membership to the Collective.  This will give you no real power, by default.
 - Transfer your repository to the Collective.  (Main Github Repo Page -> Settings -> Options -> Scroll down -> Transfer Ownership to `Synthesis-Collective`)
@@ -28,5 +31,11 @@ Then the Collective might be a good option to consider.
 - You can fork your own copy if you wish, or just work directly on the main repo that now lives within the Collective.
 - If you do not fork, all links to your previous repo's location will automatically redirect to the collective's copy.
 
+## Style and Formatting
+Everyone codes differently, especially in an environment like this where everyone is from different coding backgrounds.  This is okay for new and exploratory code.
+
+However, patchers within the collective should gravitate towards C# Visual Studio formatting rules.  **If you're adjusting code that already exists, it should not move -farther- away from C# styling.**  As such, over time, most patchers within the collective should stabilize into VS formatted code and C# naming conventions.
+
+None of this is a strict rule, but just a general guideline that should be considered when making a PR to contribute to a Collective patcher.  PRs that aggressively deviate existing code away from typical C# formatting can be asked to reverse those changes before the PR will be accepted.
 
 More questions?  Swing by the [Discord](https://discord.gg/GdKZ3SH) and chat!
