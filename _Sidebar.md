@@ -3,6 +3,7 @@
   * [[Installation]]
   * [[Typical Usage]]
   * [[Versioning]]
+  * [[Load Order and Previous Patchers]]
   * [[FAQ and Troubleshooting]]
 * Patcher Types
   * [[Git Repository]]
