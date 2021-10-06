@@ -47,4 +47,25 @@ ModB.esp
 `ModB.esp` will not be considered by either, as it is later in the load order.
 
 ## Group Order Should Match Load Order
-It is important to note that generally Groups should be run in the same order they appear on the load order.
+It is important to note that generally Groups should be run in the same order they appear on the load order. 
+
+Running patcher groups in a different order can result in unexpected output.  
+
+For example, if the Synthesis groups are listed:
+```
+GroupA
+GroupB
+```
+But are listed in your load order as:
+```
+GroupB.esp
+GroupA.esp
+```
+Then the following will occur:
+- GroupA will run first
+- GroupA will see GroupB's contents, but stale from the previous run
+- GroupB will run second, and perhaps change its contents
+
+The result is that A has now built itself on an outdated understanding of B.  This may or may not mean the results will not be as expected, and a 2nd run will suddenly "fix" the issue as now A will see B's new results.
+
+Instead, it is recommended to keep the ordering in sync, unless you plan to run the groups independently in some special custom setup.
