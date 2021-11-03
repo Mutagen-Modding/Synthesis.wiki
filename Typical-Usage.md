@@ -20,7 +20,7 @@ Some patchers either require extra input, or offer customization options.  Some 
 
 The settings files for a given patcher can be found in:
 
-**[Path To The Synthesis Exe]/Data/[Patcher Name]/**
+**[Path To The Synthesis Exe]/Data/[Profile Name]/[Patcher Name]/**
 
 Each patcher will expose their settings files in different ways, so refer to the specific patcher for documentation.   Note that not all patchers have extra settings.
 
