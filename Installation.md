@@ -1,15 +1,15 @@
-# Install .NET 5.0 SDK
+# Install .NET 6.0 SDK
 A good place to go for this is:
 https://dotnet.microsoft.com/download
 
-**Be sure to choose .NET 5.0 SDK:**
+**Be sure to choose .NET 6.0 SDK:**
 
 ![Highlight of the download you should choose](https://i.imgur.com/B8Ta88Q.png)
 
-Installing just the .NET 5.0 Runtime will let you open Synthesis, but it will not be able to build patchers and run them.  **The SDK is required for the whole pipeline to work as intended.**
+Installing just the .NET 6.0 Runtime will let you open Synthesis, but it will not be able to build patchers and run them.  **The SDK is required for the whole pipeline to work as intended.**
 
 ### Do NOT install/uninstall multiple SDKs repeatedly
-If after installing the .NET 5.0 SDK as instructed above it doesn't work, try following [this FAQ first](https://github.com/Mutagen-Modding/Synthesis/discussions/135)
+If after installing the .NET 6.0 SDK as instructed above it doesn't work, try following [this FAQ first](https://github.com/Mutagen-Modding/Synthesis/discussions/135)
 
 # Restart
 It's usually a good idea to restart your computer after installing DotNet SDK.  Helps things settle in.
