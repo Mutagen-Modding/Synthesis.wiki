@@ -1,9 +1,7 @@
 By default, Synthesis comes with one large group, named Synthesis.  Putting patchers inside and running them results in all of their content being added to one single mod named `Synthesis.esp`.
 
-Sometimes it is desirable to have Synthesis export different patcher results into different mods.
-
 # Synthesis Groups
-Synthesis groups is a feature that helps organize what patchers will go into what mods.
+Synthesis can also be set up to export different patcher results into different mods.  Synthesis groups is a feature that helps organize what patchers will go into what mods.
 
 Each group will export its contained patchers into a mod with the name of the group.
 A group named `Synthesis` will be exported to a mod called `Synthesis.esp`
