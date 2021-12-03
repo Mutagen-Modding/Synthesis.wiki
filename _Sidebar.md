@@ -2,6 +2,7 @@
 * Overview
   * [[Installation]]
   * [[Typical Usage]]
+  * [[Multiple Output Mods]]
   * [[Versioning]]
   * [[Load Order and Previous Patchers]]
   * [[FAQ and Troubleshooting]]
