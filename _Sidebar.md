@@ -15,6 +15,7 @@
   * [[Coding a Patcher]]
   * [[Running a Patcher]]
   * [[Extra Input]]
+  * [[Internal Data]]
   * [[Publishing a Patcher]]
   * [[Synthesis Collective]]
   * [[Forking a Patcher]]
