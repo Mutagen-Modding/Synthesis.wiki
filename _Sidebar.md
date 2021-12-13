@@ -14,7 +14,7 @@
   * [[Create a Patcher]]
   * [[Coding a Patcher]]
   * [[Running a Patcher]]
-  * [[Extra Input]]
+  * [[User Input]]
   * [[Internal Data]]
   * [[Publishing a Patcher]]
   * [[Synthesis Collective]]
