@@ -24,10 +24,28 @@ As a user, each patcher in Synthesis' UI comes with controls to modify what vers
 ![](https://i.imgur.com/UjVo97u.png)
 
 ### Match
-Each patcher is coded at a certain point in time.  They list whatever version they want to work with when they develop their patcher.  These listed versions are what Synthesis refers to as `Match` versions.  As time progresses, this listed version might become "old" as newer versions of `Mutagen` or `Synthesis` get released.
+Each patcher is coded at a certain point in time.  The developer lists whatever version they want to work with when they develop their patcher.  These listed versions are what Synthesis refers to as `Match` versions.  As time progresses this listed version will become "old" as newer versions of `Mutagen` or `Synthesis` get released.
 
-By setting a patcher to "Match", you are telling it to use the same versions of the libraries as it was coded with.  This will be the most "compatible", but might miss out on some necessary bugfixes.
+By setting a patcher to `Match`, you are telling it to use the same versions of the libraries as it was coded with.  This will be the most compatible, but might miss out on some necessary bugfixes.
 
 ### Manual
-This setting allows you to control the versioning to be used explicitly by typing in the desired version by hand. 
+This setting allows you to control the versioning to be used explicitly by typing in the desired version by hand.  It will also show a blue arrow when there's a newer version than the one you typed, which you can click manually to upgrade, if you so choose.
 
+![](https://i.imgur.com/u1xRQwE.gif)
+
+### Latest
+This will upgrade the patcher to use the latest version of Mutagen/Synthesis libraries automatically.  It's usually recommended to avoid using this, in favor of `Manual`, which lets you click the upgrade buttons yourself so you know when things are being upgraded.
+
+### Profile
+This option helps keeps all of your patchers in sync.  The profile settings area has the versioning options described above, and all patchers set to `Profile` will follow along.  This keeps you from needing to manage/upgrade each patcher individually. 
+
+![](https://i.imgur.com/Fa3zrYr.gif)
+
+This is the preferred route for most patchers.  Set them all to `Profile`, and set your `Profile` settings to Latest/Manual as per your preference.
+
+# Patcher Versioning Controls
+The last aspect of versioning is the patcher code itself.  This is the code the developer wrote -using- `Mutagen` and `Synthesis` to accomplish a specific goal.  There are a few options available for controlling what patcher code you want to be run.
+
+Most of the concepts here are `Git` concepts and lingo, which is the system that helps version code and let you "travel back in time" to past states.
+
+## Branch
