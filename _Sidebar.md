@@ -3,6 +3,7 @@
   * [[Installation]]
   * [[Typical Usage]]
   * [[Multiple Output Targets]]
+  * [[Blacklisting Mods]]
   * [[Versioning]]
   * [[Load Order and Previous Patchers]]
   * [[FAQ and Troubleshooting]]
