@@ -4,7 +4,7 @@ By default, Synthesis comes with one large group, named Synthesis.  Putting patc
 Synthesis can also be set up to export different patcher results into different mods.  Synthesis groups is a feature that helps organize what patchers will go into what mods.
 
 Each group will export its contained patchers into a mod with the name of the group.
-A group named `Synthesis` will be exported to a mod called `Synthesis.esp`
+A group named `MyPatch` will be exported to a mod called `MyPatch.esp`
 
 ## Adding a Group
 Clicking the new group button will add a fresh group to your pipeline
