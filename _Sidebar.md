@@ -18,6 +18,7 @@
   * [[User Input]]
   * [[Internal Data]]
   * [[Publishing a Patcher]]
+  * [[Nexus Integration]]
   * [[Synthesis Collective]]
   * [[Forking a Patcher]]
   * [[Non Mutagen Patchers and the CLI]]
