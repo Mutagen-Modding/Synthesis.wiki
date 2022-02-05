@@ -5,6 +5,7 @@
   * [[Multiple Output Targets]]
   * [[Blacklisting Mods]]
   * [[Versioning]]
+  * [[.synth Meta Files]]
   * [[Load Order and Previous Patchers]]
   * [[FAQ and Troubleshooting]]
 * Patcher Types
