@@ -15,6 +15,14 @@ You can either look around in the wild yourself, or you can make use of the buil
 
 ![Patcher Browser](https://i.imgur.com/63IgcRf.png)
 
+## Using .Synth files
+Alternatively, Synthesis patchers can be distributed via `.synth` files.  These files simply instruct the program to add the patcher as if you did the above steps.
+
+To use a `.synth` file:
+- Open Synthesis
+- Select the group you want to add the patcher to.  Initially there is only one, so you can skip this step
+- Double click the `.synth` file on the desktop
+
 # Customizing Patcher Input
 Some patchers either require extra input, or offer customization options.  Some use the settings panel within Synthesis itself, while others use extra json files.
 
