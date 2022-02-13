@@ -4,6 +4,7 @@
   * [[Typical Usage]]
   * [[Multiple Output Targets]]
   * [[Blacklisting Mods]]
+  * [[Starting Into a Specific Profile]]
   * [[Versioning]]
   * [[.synth Files]]
   * [[Load Order and Previous Patchers]]
