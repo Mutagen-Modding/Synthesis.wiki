@@ -23,6 +23,8 @@ To use a `.synth` file:
 - Select the group you want to add the patcher to.  Initially there is only one, so you can skip this step
 - Double click the `.synth` file on the desktop
 
+![](https://i.imgur.com/1bQ23Zu.gif)
+
 # Customizing Patcher Input
 Some patchers either require extra input, or offer customization options.  Some use the settings panel within Synthesis itself, while others use extra json files.
 
