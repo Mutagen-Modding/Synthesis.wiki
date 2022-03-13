@@ -43,6 +43,11 @@ This option helps keeps all of your patchers in sync.  The profile settings area
 
 This is the preferred route for most patchers.  Set them all to `Profile`, and set your `Profile` settings to Latest/Manual as per your preference.
 
+## Using Prerelease Versions
+Sometimes you might want to use a new experimental version of the libraries.  To allow this, check the `Prerelease` checkbox in the profile settings
+
+![](https://i.imgur.com/pT8Snpt.gif)
+
 # Patcher Versioning Controls
 The last aspect of versioning is the patcher code itself.  This is the code the developer wrote -using- `Mutagen` and `Synthesis` to accomplish a specific goal.  There are a few options available for controlling what patcher code you want to be run.
 
