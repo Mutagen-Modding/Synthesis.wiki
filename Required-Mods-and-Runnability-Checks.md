@@ -26,9 +26,10 @@ public static void CheckRunnability(IRunnabilityState state)
 Synthesis will identify this function exists and call it when it's interested if your patcher is runnable.
 
 ## Best Practices
+Runnability checks are meant for quick easily verifiable items like the presence of mods/files/etc. 
 Synthesis may run them often.  It's best to keep these checks as cheap as possible and not do any work within them.
 
-If an obscure requirement takes a lot of work to identify whether it would succeed or not, and might take several seconds to calculate, then that's best to keep within the RunPatch side and fail late.   Runnability checks are meant for quick easily verifiable items like the presence of mods/files/etc. 
+If an obscure requirement takes a lot of work to identify whether it would succeed or not, and might take several seconds to calculate, then that's best to keep that expensive logic within the RunPatch side.
 
 # Required Mods
 Given that this is a common requirement of patchers to have a mod they require, there are special systems in place to help facilitate this.
