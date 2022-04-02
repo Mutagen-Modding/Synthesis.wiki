@@ -17,6 +17,7 @@
   * [[Create a Patcher]]
   * [[Coding a Patcher]]
   * [[Running a Patcher]]
+  * [[Runnability Checks]]
   * [[User Input]]
   * [[Internal Data]]
   * [[Publishing a Patcher]]
