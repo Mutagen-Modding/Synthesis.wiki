@@ -2,8 +2,6 @@ Often a patcher requires some mods or has some other requirements where it knows
 
 These can be written into a Runnability check, which Synthesis will run ahead of time before the user has even started a patching run.  If the check fails, then Synthesis will warn the user and block them from starting.   This is helpful, as if you instead put the check inside your RunPatch logic, then the user will find out way later perhaps after they've waited several minutes for patchers earlier in the pipeline to complete.  It's best to fail and warn as early as possible.
 
-**It's best to keep these checks as cheap as possible and not do any work within them.**
-
 # Runnability Check
 Adding a Runnability check is as easy as adding the RunPatch callback.
 
@@ -26,6 +24,11 @@ public static void CheckRunnability(IRunnabilityState state)
 ```
 
 Synthesis will identify this function exists and call it when it's interested if your patcher is runnable.
+
+## Best Practices
+Synthesis may run them often.  It's best to keep these checks as cheap as possible and not do any work within them.
+
+If an obscure requirement takes a lot of work to identify whether it would succeed or not, and might take several seconds to calculate, then that's best to keep within the RunPatch side and fail late.   Runnability checks are meant for quick easily verifiable items like the presence of mods/files/etc. 
 
 # Required Mods
 Given that this is a common requirement of patchers to have a mod they require, there are special systems in place to help facilitate this.
