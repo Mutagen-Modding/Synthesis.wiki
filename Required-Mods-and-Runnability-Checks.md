@@ -43,7 +43,7 @@ This route is preferable, as it adds the required mods to a meta file that is co
 
 ## Via Runnability Check Function
 You can also add the required mods check to an existing runnability function with some provided convenience methods:
-```
+```cs
 public static void CheckRunnability(IRunnabilityState state)
 {
     state.LoadOrder.AssertHasMod("RequiredMod.esp");
