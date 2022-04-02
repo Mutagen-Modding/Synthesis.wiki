@@ -17,7 +17,7 @@
   * [[Create a Patcher]]
   * [[Coding a Patcher]]
   * [[Running a Patcher]]
-  * [[Runnability Checks]]
+  * [[Required Mods and Runnability Checks]]
   * [[User Input]]
   * [[Internal Data]]
   * [[Publishing a Patcher]]
