@@ -8,6 +8,7 @@
   * [[Versioning]]
   * [[.synth Files]]
   * [[Load Order and Previous Patchers]]
+  * [[Language Settings]]
   * [[FAQ and Troubleshooting]]
 * Patcher Types
   * [[Git Repository]]
