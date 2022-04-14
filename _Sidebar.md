@@ -4,11 +4,12 @@
   * [[Typical Usage]]
   * [[Multiple Output Targets]]
   * [[Blacklisting Mods]]
-  * [[Starting Into a Specific Profile]]
   * [[Versioning]]
   * [[.synth Files]]
   * [[Load Order and Previous Patchers]]
   * [[Language Settings]]
+  * [[Running With Existing Saves]]
+  * [[Starting Into a Specific Profile]]
   * [[FAQ and Troubleshooting]]
 * Patcher Types
   * [[Git Repository]]
