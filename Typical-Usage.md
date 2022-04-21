@@ -34,6 +34,9 @@ The settings files for a given patcher can be found in:
 
 Each patcher will expose their settings files in different ways, so refer to the specific patcher for documentation.   Note that not all patchers have extra settings.
 
+# Familiarize Yourself With the Versioning Systems
+Synthesis can artificially upgrade patchers to newer versions of Mutagen, and each patcher can potentially have its own specific settings for what Mutagen version it will use.  Typically it's best to keep it simple and follow the [typical recommended setup](https://github.com/Mutagen-Modding/Synthesis/wiki/Versioning#recommended-setup).  This will give you precise control over when you upgrade, while allowing you to revert patchers that have problems running into hyper compatibility mode.
+
 # Running the Patcher Pipeline
 Once you have a list of patchers, you can run them to create a single `Synthesis.esp` patch file which will contain all the changes from the patchers.  
 
