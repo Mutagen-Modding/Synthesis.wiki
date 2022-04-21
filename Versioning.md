@@ -43,6 +43,15 @@ This option helps keeps all of your patchers in sync.  The profile settings area
 
 This is the preferred route for most patchers.  Set them all to `Profile`, and set your `Profile` settings to Latest/Manual as per your preference.
 
+## Recommended Setup
+The recommended default setup is:
+- Go to profile settings, and set to `Manual`
+- Press `Reset Patchers to Profile`, if you want to snap them all to follow the profile settings.
+- Hit the blue upgrade button to upgrade Mutagen/Synth to newest at your leisure when it makes sense for you
+- Any single patchers that can't run can be individually set to `Match` for compatibility
+
+![](https://i.imgur.com/QMA0bNI.png)
+
 ## Using Prerelease Versions
 Sometimes you might want to use a new experimental version of the libraries.  To allow this, check the `Prerelease` checkbox in the profile settings
 
