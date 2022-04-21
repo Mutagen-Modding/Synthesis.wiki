@@ -48,7 +48,7 @@ The recommended default setup is:
 - Go to profile settings, and set to `Manual`
 - Press `Reset Patchers to Profile`, if you want to snap them all to follow the profile settings.
 - Hit the blue upgrade button to upgrade Mutagen/Synth to newest at your leisure when it makes sense for you
-- Any single patchers that can't run can be individually set to `Match` for compatibility
+- Any single patchers that can't run can be individually set to `Match` for maximum compatibility
 
 ![](https://i.imgur.com/QMA0bNI.png)
 
