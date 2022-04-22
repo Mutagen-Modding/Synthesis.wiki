@@ -1,7 +1,13 @@
 Synthesis comes with a few profile settings to help users that are targeting a language besides English.
 
 # Typical Usage
+## Language Using Strings Files
 - Turn on `Localize`
+- Select your Target Language in the dropdown
+
+## Alternative Language Via Embedded English Systems
+Lots of communities (Japanese, for ex) have opted to not use strings files, and instead embed within the the esp file themselves by interpreting the embedded strings as UTF8 rather than the typical encoding.
+- Leave `Localize` off
 - Select your Target Language in the dropdown
 
 # Localize
