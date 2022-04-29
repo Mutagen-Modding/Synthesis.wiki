@@ -18,4 +18,4 @@ Synthesis.esp
 OtherProgramThatRunsOnEntireLoadOrder.esp
 ```
 
-You would then run Synthesis first, and then the other program.   Synthesis would regenerate without considering the other programs content, and then the other program would build on top.
+You would then run Synthesis first, and then the other program.   Synthesis would regenerate without considering the other program's content, and then the other program would build on top.
