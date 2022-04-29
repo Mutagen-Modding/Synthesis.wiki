@@ -7,6 +7,7 @@
   * [[Versioning]]
   * [[.synth Files]]
   * [[Load Order and Previous Patchers]]
+  * [[Interaction With Other Dynamic Mod Generators]]
   * [[Language Settings]]
   * [[Running With Existing Saves]]
   * [[Starting Into a Specific Profile]]
