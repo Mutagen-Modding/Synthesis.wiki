@@ -4,6 +4,11 @@ In addition to the pipeline "specifications", Synthesis also offers an accompany
 
 ![](https://camo.githubusercontent.com/14645a017d60cc52ae0154e60e512eadf7f75c92/68747470733a2f2f692e696d6775722e636f6d2f576a32664761462e676966)
 
+# What does Synthesis do?
+It allows modders to develop "patchers".  These allow for the ability to make mods via code, rather than by hand.
+
+Synthesis lets you add as many of these patcher "mods" as you like, and bundle them together into one single mod file: `Synthesis.esp`.  Should rerun Synthesis any time you add/remove mods, so the dynamic patchers can change and adapt to the new content.
+
 # For Users:
 Easily add patchers and run patcher pipelines on your game.  
 
