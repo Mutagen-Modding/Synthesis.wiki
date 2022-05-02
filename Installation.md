@@ -23,9 +23,6 @@ Unzip the archive somewhere you like.  Make sure you bring along ALL the files w
 
 It will create a few files nearby itself, so it is good to put it within its own folder.
 
-## Using MO2?
-Make sure to pick up v2.4 or newer
-
 # Run Synthesis
 You're ready to run Synthesis!
 
