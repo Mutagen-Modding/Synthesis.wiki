@@ -13,8 +13,6 @@ Easily add patchers and run patcher pipelines on your game.
 [[Typical Usage]]
 
 # For Developers:
-**Synthesis is a flexible patcher pipeline system.** Its intention is to be able to support any patcher program, regardless of what language it is written in, as long as it conforms to [some standards](https://github.com/Mutagen-Modding/Synthesis/wiki/Non-Mutagen-Patchers-and-the-CLI).
-
-But typically, you want to utilize development tools provided by Synthesis to help you create Mutagen patchers from scratch easily
+Typically, you want to utilize development tools provided by Synthesis to help you create Mutagen patchers from scratch.
 
 [[Create a Patcher]]
