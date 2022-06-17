@@ -6,11 +6,11 @@ This style uses a local C# project which is compiled and run as a patcher.
 
 **This is the recommended patcher type for developers**
 
+- Preferred route any time you want to run raw code from a folder that you downloaded/created yourself
 - Can create new patcher Solutions/Projects or latch on to existing projects
    - Generated solutions come with a lot of initial settings configured for you, such as Nullability errors.
 - Code can be developed in an IDE on the side, but run from within Synthesis as part of a larger patcher pipeline. 
 - Meta information tooling is offered to customize the patcher's information such as descriptions/nicknames/visibility in the patcher browser
-- Preferred route any time you want to run raw code from a folder that you downloaded/created yourself
 
 ## Required Input
 The basic input required is:
