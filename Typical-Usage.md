@@ -46,3 +46,5 @@ You can click on any specific patcher to see specifics about it, or any errors i
 
 # Enable in your Load Order
 Once a patch is created, you'll want to use your favorite tool and make sure the results look good and then add the patch to your load order!
+## Placement matters
+Be aware that the location you put the patch in your load order matters.  [Read more here](https://github.com/Mutagen-Modding/Synthesis/wiki/Load-Order-and-Previous-Patchers)
