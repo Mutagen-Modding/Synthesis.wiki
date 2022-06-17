@@ -8,7 +8,7 @@ Notes:
 - If no `ActionsForEmptyArgs` is defined, then this mode will not be able to run.
 
 # Synthesis GUI
-Patcher solutions can be run from inside the Synthesis GUI, by adding them as a Synthesis patcher.  The recommended type is [Solution](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution-%28Dev%29) patchers, but [External Program](https://github.com/Mutagen-Modding/Synthesis/wiki/External-Program) can be used, too.
+Patcher solutions can be run from inside the Synthesis GUI, by adding them as a Synthesis patcher.  The recommended type is [Solution](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution) patchers, but [External Program](https://github.com/Mutagen-Modding/Synthesis/wiki/External-Program) can be used, too.
 
 Notes:
 - Lets you run your in-development patcher alongside several other patchers to see their combined results
