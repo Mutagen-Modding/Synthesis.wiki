@@ -2,9 +2,10 @@
 ![](https://i.imgur.com/FUGCqsN.png)
 
 ## Goals and Reasons to Choose
+This style uses a local C# project which is compiled and run as a patcher.
+
 **This is the recommended patcher type for developers**
 
-This type latches on to a local C# project which is compiled and run as a patcher.
 - Can create new patcher Solutions/Projects or latch on to existing projects
    - Generated solutions come with a lot of initial settings configured for you, such as Nullability errors.
 - Code can be developed in an IDE on the side, but run from within Synthesis as part of a larger patcher pipeline. 
