@@ -1,16 +1,17 @@
 # Local Solution Patcher
-**This is the recommended patcher type for developers**
-
 This system lets you point Synthesis to a folder containing a Solution with the raw code that makes up a patcher.
 
 ![](https://i.imgur.com/FUGCqsN.png)
 
 ## Goals and Reasons to Choose
-This type latches on to a local C# project which is compiled and run as a patcher.  It is geared towards enabling patcher development.
+**This is the recommended patcher type for developers**
+
+This type latches on to a local C# project which is compiled and run as a patcher.
 - Can create new patcher Solutions/Projects or latch on to existing projects
    - Generated solutions come with a lot of initial settings configured for you, such as Nullability errors.
 - Code can be developed in an IDE on the side, but run from within Synthesis as part of a larger patcher pipeline. 
 - Meta information tooling is offered to customize the patcher's information such as descriptions/nicknames/visibility in the patcher browser
+- Preferred route any time you want to run raw code from a folder that you downloaded/created yourself
 
 ## Required Input
 The basic input required is:
