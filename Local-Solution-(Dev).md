@@ -1,9 +1,7 @@
 # Local Solution Patcher
 **This is the recommended patcher type for developers**
 
-
-This system lets you point Synthesis to a folder containing a Solution with the raw code that makes up a patcher.  You might do this as you're developing a patcher yourself, and/or if you don't want to use the typical Git Patcher systems and want to store the code on your disk yourself for safekeeping.
-
+This system lets you point Synthesis to a folder containing a Solution with the raw code that makes up a patcher.
 
 ![](https://i.imgur.com/FUGCqsN.png)
 
