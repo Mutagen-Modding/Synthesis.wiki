@@ -11,11 +11,15 @@ There are a few alternatives, but the one recommended for new users is the Git R
 You can read about the other types of patchers [here](https://github.com/Mutagen-Modding/Synthesis/wiki/Patcher-Types).
 
 ## Locate a Patcher
+### Browse
 You can either look around in the wild yourself, or you can make use of the built in list of existing patchers.  Within a `Git Repository` patcher, there is a `Browse` section with an automatically populated list:
 
 ![Patcher Browser](https://i.imgur.com/63IgcRf.png)
 
-## Using .Synth files
+### Input Tab
+Alternatively, if you have the github address you want to use you can paste it directly into the `Input` tab.
+
+### Using .Synth files
 Alternatively, Synthesis patchers can be distributed via `.synth` files.  These files simply instruct the program to add the patcher as if you did the above steps.
 
 To use a `.synth` file:
