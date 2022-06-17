@@ -4,7 +4,7 @@
 ## Solution Patcher
 Synthesis provides bootstrapping functionality to get new Mutagen patchers off the ground fairly easily.
 
-These systems can be found by creating a new [Local Solution patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution-%28Dev%29), which is the preferred patcher type for developers.
+These systems can be found by creating a new [Local Solution patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/Local-Solution), which is the preferred patcher type for developers.
 
 ![](https://i.imgur.com/06H1CRa.png)
 
