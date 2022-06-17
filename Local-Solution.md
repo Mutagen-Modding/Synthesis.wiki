@@ -1,6 +1,4 @@
 # Local Solution Patcher
-This system lets you point Synthesis to a folder containing a Solution with the raw code that makes up a patcher.
-
 ![](https://i.imgur.com/FUGCqsN.png)
 
 ## Goals and Reasons to Choose
