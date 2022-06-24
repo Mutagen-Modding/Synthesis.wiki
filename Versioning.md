@@ -1,4 +1,4 @@
-Synthesis and the patchers it runs have a lot of versioning concepts to consider.  These are important for determining which code will be run and how when making your patches.  This wiki outlines the different concepts.
+Synthesis has a few distinct versioning concepts.  These are important for determining which code will be run and how when making your patches.  This wiki outlines the different concepts.
 
 # UI Version
 Synthesis itself has an exe that is the GUI that you interact with.  The version the UI is running is what is listed at the top right of the window.
