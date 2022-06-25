@@ -56,4 +56,4 @@ Patchers that are listed on the store use a meta json file to specify some custo
 ## More Topics
 [[Coding a Patcher]]
 
-[[Running a Patcher]]
+[Running a Patcher](https://github.com/Mutagen-Modding/Synthesis/wiki/Running-and-Debugging)
