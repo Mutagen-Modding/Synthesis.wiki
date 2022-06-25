@@ -15,7 +15,7 @@
 * Patcher Types
   * [[Git Repository]]
   * [[External Program]]
-  * [[Local Solution (Dev)]]
+  * [[Local Solution]]
 * Developers
   * [[Create a Patcher]]
   * [[Coding a Patcher]]
