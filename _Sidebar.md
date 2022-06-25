@@ -26,6 +26,7 @@
   * [[Internal Data]]
   * [[Publishing a Patcher]]
   * [[Nexus Integration]]
+  * [[Supporting Multiple Games]]
   * [[Synthesis Collective]]
   * [[Forking a Patcher]]
   * [[Non Mutagen Patchers and the CLI]]
