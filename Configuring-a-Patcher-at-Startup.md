@@ -1,4 +1,17 @@
-The main method of a patcher is dedicated to calling SynthesisPipeline, which is a builder that lets you customize how and what your patcher is going to run.  The main method as created by the template system can be left as-is for a basic setup, but it can be customized to your needs from there.
+The main method of a patcher is dedicated to calling SynthesisPipeline, which is a builder that lets you customize how and what your patcher is going to run. 
+
+```cs
+// A typical main method as given by the new template systems
+public static async Task<int> Main(string[] args)
+{
+    return await SynthesisPipeline.Instance
+        .AddPatch<ISkyrimMod, ISkyrimModGetter>(RunPatch)
+        .SetTypicalOpen(GameRelease.SkyrimSE, "YourPatcher.esp")
+        .Run(args);
+}
+```
+
+The main method as created by the template system can be left as-is for a basic setup, but it can be customized to your needs from there.
 
 ## AddPatch
 Adds a Game Category to be handled by your patcher, and lets you decide what function should be called when your patcher is being run for that game.  One `AddPatch` is generally required, as it's the entry point into your patcher for the game you want to target.
