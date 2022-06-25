@@ -26,7 +26,7 @@ The state object given to your RunPatch contains several important objects:
 - PatchMod: The export patch mod object that all changes should be applied to
 - [LoadOrder](https://github.com/Mutagen-Modding/Mutagen/wiki/Load-Orders-and-Winning-Overrides):  Object containing all the readonly mod objects on the load order
 - [LinkCache](https://github.com/Mutagen-Modding/Mutagen/wiki/LinkCache%3A-Record-Lookup):  Link Cache created from the load order
-- ExtraSettingsDataPath:  Path where any custom [[Extra Input]] will be located
+- ExtraSettingsDataPath:  Path where any custom [Internal Data](https://github.com/Mutagen-Modding/Synthesis/wiki/Internal-Data) will be located
 
 # Typical Simple Code
 Typical code for a Synthesis patcher consists of locating Winning Overrides for a record type, and adding them to the output patch mod with some changes.  Here is a simplistic example:
