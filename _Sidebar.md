@@ -19,6 +19,7 @@
 * Developers
   * [[Create a Patcher]]
   * [[Coding a Patcher]]
+  * [[Configuring a Patcher at Startup]]
   * [[Running a Patcher]]
   * [[Debugging a Patcher]]
   * [[Required Mods and Runnability Checks]]
