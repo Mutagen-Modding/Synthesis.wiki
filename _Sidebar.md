@@ -20,6 +20,7 @@
   * [[Create a Patcher]]
   * [[Coding a Patcher]]
   * [[Running a Patcher]]
+  * [[Debugging a Patcher]]
   * [[Required Mods and Runnability Checks]]
   * [[User Input]]
   * [[Internal Data]]
