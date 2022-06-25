@@ -1,7 +1,7 @@
 The main method of a patcher is dedicated to calling SynthesisPipeline, which is a builder that lets you customize how and what your patcher is going to run. 
 
 ```cs
-// A typical main method as given by the new template systems
+// A typical main method
 public static async Task<int> Main(string[] args)
 {
     return await SynthesisPipeline.Instance
