@@ -32,3 +32,4 @@
   * [[Non Mutagen Patchers and the CLI]]
 * Other
   * [[Sharing Your Setup]]
+  * [[Synthesis vs Mutagen]]
