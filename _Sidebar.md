@@ -1,6 +1,7 @@
 * [[Home]]
 * Overview
   * [[Installation]]
+  * [[Updating UI]]
   * [[Typical Usage]]
   * [[Multiple Output Targets]]
   * [[Load Order and Previous Patchers]]
