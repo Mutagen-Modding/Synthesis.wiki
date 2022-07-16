@@ -18,4 +18,4 @@ Synthesis is a system that is built on top of Mutagen to provide an easy patcher
 - Creating an easy bootstrap project template to start coding your own patcher that hooks into the system
 
 # Summary
-Synthesis is the patcher pipeline ecosystem that helps create an accessible environment for developers to create and and users to run Mutagen code snippets
+Synthesis is the patcher pipeline ecosystem that helps create an accessible environment for developers to create and for users to run Mutagen code snippets
