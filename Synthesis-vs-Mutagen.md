@@ -15,7 +15,7 @@ Mutagen is the library that allows for reading and manipulating Bethesda plugin 
 Synthesis is a system that is built on top of Mutagen to provide an easy patcher pipeline ecosystem.  Things that Synthesis is in charge of:
 - A UI for users to control what patchers they want to install, in what groups, in what order.
 - Running dozens of patcher code snippets (patchers) from many mod authors easily in one place with one click
-- Creating an easy bootstrap project template to start coding your own patcher
+- Creating an easy bootstrap project template to start coding your own patcher that hooks into the system
 
 # Conclusion
-Synthesis is the patcher pipeline ecosystem that helps create an easy environment for developers and users to create and run Mutagen code snippets
+Synthesis is the patcher pipeline ecosystem that helps create an accessible environment for developers to create and and users to run Mutagen code snippets
