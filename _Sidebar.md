@@ -1,7 +1,6 @@
 * [[Home]]
 * Overview
   * [[Installation]]
-  * [[Updating UI]]
   * [[Typical Usage]]
   * [[Multiple Output Targets]]
   * [[Load Order and Previous Patchers]]
@@ -12,6 +11,7 @@
   * [[Language Settings]]
   * [[Running With Existing Saves]]
   * [[Starting Into a Specific Profile]]
+  * [[Updating UI]]
   * [[FAQ and Troubleshooting]]
 * Patcher Types
   * [[Git Repository]]
