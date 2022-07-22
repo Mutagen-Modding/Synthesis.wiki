@@ -19,3 +19,7 @@ OtherProgramThatRunsOnEntireLoadOrder.esp
 ```
 
 You would then run Synthesis first, and then the other program.   Synthesis would regenerate without considering the other program's content, and then the other program would build on top.
+
+# General Suggestions
+## Bashed Patch
+Probably good to run before Synthesis in the load order.  It processes leveled lists and might undesirably revert changes made by Synthesis patchers depending on the contexts.
