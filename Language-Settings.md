@@ -1,24 +1,23 @@
-Synthesis comes with a few profile settings to help users that are targeting a language besides English.
+Synthesis comes with a few profile settings to help users that are targeting a language besides English.  The typical settings you should pick depend on your situation and the patterns that your language translation mods have used.
 
-# Typical Usage
-## Language Using Strings Files
-- Turn on `Localize`
-- Select your Target Language in the dropdown
+# Language Settings Overview
+## Localize
+This setting controls whether to use `.STRINGS` file system when exporting your synthesis patches.  This will allow for a synthesis patch to export with multiple languages at once and with their associated preferred encoding, as each language is stored in their own files.
 
-## Alternative Language Via Embedded English Systems
-Lots of communities (Japanese, for ex) have opted to not use strings files, and instead embed within the the esp file themselves by interpreting the embedded strings as UTF8 rather than the typical encoding.
-- Leave `Localize` off
-- Select your Target Language in the dropdown
+## Language Dropdown
+This determines what language a mod which is not localized (does not have .strings files) should be considered to have.  This is important for different reasons depending on if you have the above Localized setting turned on:
+- If you have the above Localization setting turned on, when patchers have records from mods that were originally not localized, their string will be placed into the language strings file specified in this dropdown.
+- If you have the above Localization setting turned off, then when patchers have records from mods that were originally localized, it will take the language data from the strings file associated with the language from this dropdown and put that into the outgoing non-localized patch files.
 
-# Localize
-This should generally be turned on for non-English users
+## Use UTF8 for Embedded Strings
+By default, if Localization is turned off for a mod and .strings files are not used, the embedded strings are encoded with a non-UTF8 encoding.  But, some language modding setups have mods with non-localized strings that are stored as UTF8 (often Japanese, Chinese, etc).  This setting controls whether Synthesis should use UTF8 when reading embedded strings or not.   For default English users, this is usually good to keep off.
 
-If true, then the patch mod files that Synthesis creates as output will have their localization flags on, and will use `.strings` files.  This is important to enable when targeting languages other than English, as they allow for the more advanced and alternative encodings to be used.
+# Typical Recommended Settings
+## For English Users
+Default settings is good:
+- `Localization` -> Off
+- `Language Dropdown` -> English
+- `Use UTF8` -> Off
 
-# Language Dropdown
-This determines what language a non-localized mod should be "considered" to have.  When Synthesis patchers modify a record from a mod that is not localized, they will consider it to have the language specified by this dropdown when placing in the outgoing (localized) mod.
-
-This generally results in one of two choices:
-- You select your target language.  Any mods that are not localized will be seen to be your target language, even if their text actually reads as English/Italian, or some other language.  The text will be put into your target language's strings as if it was that language.  This can be desired if you don't mind a mix of, say, English mixed in with in your final product.  Records from any non-localized mods will keep their strings and display in-game when you're playing.
-
-- You select English.  Any mods that are non localized will be seen as English, and thus excluded from the strings files associated with your target language.   This will mean any records from non-localized mods will have their strings missing (as they didn't have any strings related to your target language)
+## For Non-English Users
+A current best practice is not yet ironed out (please feel free to swing by the discord and offer your experience and suggestions!).  The desired settings depend on the ecosystem your language community has adopted.  For example, Japanese/Chinese translation mods have seemingly opted to not use `.strings` files, and instead embed their strings into non-localized files that store with the UTF8 encoding.  Thus, for those setups, you would want to turn off `Localization`, and turn on `Use UTF8`.  But that might not be consistent with other language ecosystems or your specific setup.  The best recommendation is to read the available settings and try to navigate what combination will work for your setup.
