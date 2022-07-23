@@ -20,4 +20,8 @@ Default settings is good:
 - `Use UTF8` -> Off
 
 ## For Non-English Users
-A current best practice is not yet ironed out (please feel free to swing by the discord and offer your experience and suggestions!).  The desired settings depend on the ecosystem your language community has adopted.  For example, Japanese/Chinese translation mods have seemingly opted to not use `.strings` files, and instead embed their strings into non-localized files that store with the UTF8 encoding.  Thus, for those setups, you would want to turn off `Localization`, and turn on `Use UTF8`.  But that might not be consistent with other language ecosystems or your specific setup.  The best recommendation is to read the available settings and try to navigate what combination will work for your setup.
+A current best practice is not yet ironed out (please feel free to swing by the discord and offer your experience and suggestions!). 
+
+The desired settings depend on the ecosystem your language community has adopted.  For example, Japanese/Chinese translation mods have seemingly opted to not use `.strings` files, and instead embed their strings into non-localized files that store with the UTF8 encoding.  Thus, for those setups, you would want to turn off `Localization`, and turn on `Use UTF8`.  
+
+But that might not be consistent with other language ecosystems or your specific setup.  The best recommendation is to read the available settings and try to navigate what combination will work for your setup.  If you find what works for you, please give some feedback so that this documentation can be better filled out!
