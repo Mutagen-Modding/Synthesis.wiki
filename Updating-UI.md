@@ -1,6 +1,9 @@
 # Keep the UI Exe Up to Date
 There are a few [Versioning](https://github.com/Mutagen-Modding/Synthesis/wiki/Versioning) concepts within the Synthesis ecosystem, but the UI itself should generally be kept up to date with the newest version.
 
+# Update .Net SDK
+If the [Installation Instructions](https://github.com/Mutagen-Modding/Synthesis/wiki/Installation) have updated, you might need to install the newest .Net SDK
+
 # Updating the UI
 - Go to [Releases](https://github.com/Mutagen-Modding/Synthesis/releases) and download the latest stable version.
 - Optionally back up your settings.  This includes:
