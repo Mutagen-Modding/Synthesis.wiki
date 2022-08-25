@@ -4,6 +4,7 @@
   * [[Typical Usage]]
   * [[Multiple Output Targets]]
   * [[Load Order and Previous Patchers]]
+  * [[Overriding Data Folder Path]]
   * [[Blacklisting Mods]]
   * [[Versioning]]
   * [[.synth Files]]
