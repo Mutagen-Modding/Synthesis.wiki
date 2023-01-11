@@ -17,7 +17,9 @@
 A good place to go for this is:
 https://dotnet.microsoft.com/download
 
-**The SDK is required for the whole pipeline to work as intended.**  Some downloads might offer just the "Runtime".  Make sure what you're downloading mentions "SDK".
+.NET 6.0 or 7.0 is okay.
+
+**An SDK is required for the whole pipeline to work as intended.**  Some downloads might offer just the "Runtime".  Make sure what you're downloading mentions "SDK".
 
 ### Do NOT install/uninstall multiple SDKs repeatedly
 If after installing the .NET 6.0 SDK as instructed above it doesn't work, try following [this FAQ first](https://github.com/Mutagen-Modding/Synthesis/discussions/135)
