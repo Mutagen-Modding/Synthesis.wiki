@@ -28,7 +28,7 @@ Clicking the new group button will add a fresh group to your pipeline
 ![](https://i.imgur.com/99v7YqM.png)
 
 ## Renaming a Group
-After creating a new Group, you will want to give it a name before it is usable.  This can only be done by selecting the group and renaming it in the right side panel
+After creating a new Group, you will want to give it a name before it is usable.  This can only be done by focusing the group and renaming it in the right side panel
 ![](https://i.imgur.com/cWTEkXz.gif)
 
 ## Adding Patchers to Group
