@@ -31,7 +31,7 @@ By default, if Localization is turned off for a mod and .strings files are not u
 Default settings is good:
 - `Localization` -> Off
 - `Language Dropdown` -> English
-- `Use UTF8` -> Off
+- `Use UTF8 for Embedded Strings` -> Off
 
 ## For Non-English Users
 A current best practice is not yet ironed out (please feel free to swing by the discord and offer your experience and suggestions!). 
