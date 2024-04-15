@@ -36,6 +36,8 @@ When creating a new patcher, Synthesis will construct and set up several default
 ## Locating the Code
 The Local Solution Patcher can open your preferred IDE, or you can navigate and open the solution yourself.
 
+NOTE:  While the Synthesis UI helps make a new solution, once it's made, it is recommended to just open it with your IDE, and not use the Synthesis UI during active development.  Only use the Synthesis UI if you're interested in testing your patcher alongside other patchers (not usually interesting).
+
 A patcher project should have a `Program.cs` file with the initial Synthesis bootstrapping code already in place.
 
 ```csharp
