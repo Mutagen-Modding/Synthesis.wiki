@@ -9,7 +9,7 @@ Additionally, the Synthesis system leverages these [Git Patchers](https://github
 - Automatic listing in the Synthesis search systems
 - Automatic upgrades over time via the [Versioning System](https://github.com/Mutagen-Modding/Synthesis/wiki/Versioning), which reduces the need for maintenance on your end.
 
-As such, it is highly recommended that your Synthesis Patcher finds a home on some Git based site like GitHub.
+As such, it is highly recommended that your Synthesis Patcher's actual code is put onto GitHub.
 
 However, you can still have a page on the Nexus.  It just won't be where you upload the raw source code to.
 
